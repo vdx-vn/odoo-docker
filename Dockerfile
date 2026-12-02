@@ -71,8 +71,8 @@ RUN npm install -g rtlcss
 
 # Install Odoo
 ENV ODOO_VERSION 19.0
-ARG ODOO_RELEASE=20261129
-ARG ODOO_SHA=eea8d0c671fef2fe23e1937e87e0b0d68a30b3af
+ARG ODOO_RELEASE=20261202
+ARG ODOO_SHA=ed7584b13d940fc4efa81f3b8a24973ba5237218
 RUN curl -o odoo.deb -sSL http://nightly.odoo.com/${ODOO_VERSION}/nightly/deb/odoo_${ODOO_VERSION}.${ODOO_RELEASE}_all.deb \
     && echo "${ODOO_SHA} odoo.deb" | sha1sum -c - \
     && apt-get update \
